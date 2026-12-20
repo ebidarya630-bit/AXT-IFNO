@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ebidarya630-bit.github.io/AXT-INFO/sitemap.xml
