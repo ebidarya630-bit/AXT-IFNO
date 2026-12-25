@@ -35,4 +35,4 @@ The site is bilingual (English and Persian), responsive, and includes descriptiv
 
 ## Deployment
 
-Enable GitHub Pages in repository Settings → Pages, using the `main` branch and `/ (root)` as the publishing source. The expected URL is https://ebidarya630-bit.github.io/AXT-INFO/.
+Enable GitHub Pages in repository Settings → Pages, using the `main` branch and `/ (root)` as the publishing source. The expected URL is https://ebidarya630-bit.github.io/AXT-IFNO/.
